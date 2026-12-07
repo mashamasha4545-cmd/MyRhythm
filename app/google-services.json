@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "616177462622",
+    "project_id": "myrhythm-d58e6",
+    "storage_bucket": "myrhythm-d58e6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:616177462622:android:123ffb88c2fe5b074fb3cf",
+        "android_client_info": {
+          "package_name": "com.example.myrhythm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbD8GeZC_WxAdXHKw1nUE9SGtDDh4TVaA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
